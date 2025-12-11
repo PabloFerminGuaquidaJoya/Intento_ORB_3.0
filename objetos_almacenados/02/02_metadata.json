@@ -1,0 +1,39 @@
+{
+  "id": "02",
+  "nombre": "celular",
+  "tipo": "Electrodomestico",
+  "categoria": "electronico",
+  "descripcion": "Celular samsung negro",
+  "ubicacion": "almacen",
+  "cantidad": 1,
+  "estado": "Usado",
+  "equipoId": "02",
+  "timestamp": "2025-12-05T17:01:36.627041",
+  "feature_count": 1420,
+  "images": [
+    {
+      "angle": "Frontal",
+      "filename": "02_Frontal.jpg"
+    },
+    {
+      "angle": "Trasero",
+      "filename": "02_Trasero.jpg"
+    },
+    {
+      "angle": "Lateral_Izq",
+      "filename": "02_Lateral_Izq.jpg"
+    },
+    {
+      "angle": "Lateral_Der",
+      "filename": "02_Lateral_Der.jpg"
+    },
+    {
+      "angle": "Superior",
+      "filename": "02_Superior.jpg"
+    },
+    {
+      "angle": "Inferior",
+      "filename": "02_Inferior.jpg"
+    }
+  ]
+}

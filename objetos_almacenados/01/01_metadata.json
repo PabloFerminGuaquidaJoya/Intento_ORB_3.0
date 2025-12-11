@@ -1,0 +1,39 @@
+{
+  "id": "01",
+  "nombre": "Esfero",
+  "tipo": "Util",
+  "categoria": "Papeleria",
+  "descripcion": "Esfero con recubrimiento de carton",
+  "ubicacion": "Almacen",
+  "cantidad": 1,
+  "estado": "Usado",
+  "equipoId": "01",
+  "timestamp": "2025-12-05T16:58:23.070593",
+  "feature_count": 1897,
+  "images": [
+    {
+      "angle": "Frontal",
+      "filename": "01_Frontal.jpg"
+    },
+    {
+      "angle": "Trasero",
+      "filename": "01_Trasero.jpg"
+    },
+    {
+      "angle": "Lateral_Izq",
+      "filename": "01_Lateral_Izq.jpg"
+    },
+    {
+      "angle": "Lateral_Der",
+      "filename": "01_Lateral_Der.jpg"
+    },
+    {
+      "angle": "Superior",
+      "filename": "01_Superior.jpg"
+    },
+    {
+      "angle": "Inferior",
+      "filename": "01_Inferior.jpg"
+    }
+  ]
+}
